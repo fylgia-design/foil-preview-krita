@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=foil_preview
+X-Python-2-Compatible=false
+Name=Foil Preview (beta)
+Comment=3D preview of the "Foil" layer
